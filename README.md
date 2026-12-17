@@ -6,14 +6,14 @@
 controller, an Arduino with an MPU-6050, or any ROS 2 IMU topic into the same live 3D dashboard, a replayable
 recording, or standard ROS 2 topics.
 
-[![CI](https://github.com/Kronbii/universal-imu-control-dashboard/actions/workflows/ci.yml/badge.svg)](https://github.com/Kronbii/universal-imu-control-dashboard/actions/workflows/ci.yml)
-[![Live demo](https://img.shields.io/badge/live_demo-open-b7d3a8?labelColor=0b0d0c)](https://kronbii.github.io/universal-imu-control-dashboard/)
+[![CI](https://github.com/chronosleb/universal-imu-control-dashboard/actions/workflows/ci.yml/badge.svg)](https://github.com/chronosleb/universal-imu-control-dashboard/actions/workflows/ci.yml)
+[![Live demo](https://img.shields.io/badge/live_demo-open-b7d3a8?labelColor=0b0d0c)](https://chronosleb.github.io/universal-imu-control-dashboard/)
 ![Python 3.8+](https://img.shields.io/badge/python-3.8%2B-b7d3a8?labelColor=0b0d0c)
 ![License: MIT](https://img.shields.io/badge/license-MIT-b7d3a8?labelColor=0b0d0c)
 
 <img src="docs/media/hero.webp" alt="The dashboard: an Inertial Sense RUG-3 turning in 3D over a contour-line terrain with axis callouts, live roll, pitch and yaw readouts, an attitude indicator and a heading card." width="100%">
 
-<sub>The dashboard, recorded frame by frame from its built-in simulator. <a href="https://kronbii.github.io/universal-imu-control-dashboard/">Open the live demo</a>: it runs in your browser, no hardware or install, every panel live.</sub>
+<sub>The dashboard, recorded frame by frame from its built-in simulator. <a href="https://chronosleb.github.io/universal-imu-control-dashboard/">Open the live demo</a>: it runs in your browser, no hardware or install, every panel live.</sub>
 
 </div>
 
@@ -151,7 +151,7 @@ Adding a sensor means writing one driver that emits [a handful of plain JSON mes
 ## Quick start
 
 ```bash
-git clone --recursive https://github.com/Kronbii/universal-imu-control-dashboard.git && cd universal-imu-control-dashboard
+git clone --recursive https://github.com/chronosleb/universal-imu-control-dashboard.git && cd universal-imu-control-dashboard
 ./scripts/setup.sh                 # vendor SDK, C++ bridge, dashboard (Node 20+ for the dashboard build)
 
 ./imuctl sim                    # no hardware: open http://127.0.0.1:8765
@@ -245,7 +245,7 @@ cd web && npm run dev                   # dashboard with hot reload on :5173, ag
 
 CI runs the Python tests on 3.8 and 3.12 and the dashboard's maths tests, builds the dashboard, and compiles the
 SDK and bridge. Every push to
-`main` redeploys the [live demo](https://kronbii.github.io/universal-imu-control-dashboard/).
+`main` redeploys the [live demo](https://chronosleb.github.io/universal-imu-control-dashboard/).
 
-The dashboard's look follows [ramikronbi.com](https://ramikronbi.com). MIT licensed; the Inertial Sense SDK is MIT
+Maintained by [Chronos](https://chronosleb.com), an engineering lab and startup incubator in Beirut. MIT licensed; the Inertial Sense SDK is MIT
 under its own copyright.
