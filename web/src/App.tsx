@@ -67,7 +67,7 @@ export function App() {
       </main>
       <footer className="footer">
         <span>
-          Universal IMU Control Dashboard · <a href="https://github.com/Kronbii/universal-imu-control-dashboard">github.com/Kronbii/universal-imu-control-dashboard</a>
+          Universal IMU Control Dashboard · <a href="https://github.com/chronosleb/universal-imu-control-dashboard">github.com/chronosleb/universal-imu-control-dashboard</a>
         </span>
         <span>FRD body · NED world · SI units · docs/protocol.md</span>
       </footer>

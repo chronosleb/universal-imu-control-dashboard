@@ -8,7 +8,7 @@ version = "0.2.0"
 description = "Stream any IMU or AHRS (Inertial Sense, MAVLink, serial/UDP lines, ROS 2) to a live 3D dashboard, a recording, or ROS 2."
 readme = "README.md"
 license = { text = "MIT" }
-authors = [{ name = "Rami Kronbi" }]
+authors = [{ name = "Chronos" }]
 requires-python = ">=3.8"
 dependencies = []
 keywords = ["imu", "ahrs", "inertial", "mavlink", "px4", "ros2", "madgwick", "dashboard", "inertial-sense"]
@@ -23,8 +23,8 @@ classifiers = [
 mavlink = ["pymavlink>=2.4", "pyserial>=3.5"]
 
 [project.urls]
-Homepage = "https://github.com/Kronbii/universal-imu-control-dashboard"
-Demo = "https://kronbii.github.io/universal-imu-control-dashboard/"
+Homepage = "https://github.com/chronosleb/universal-imu-control-dashboard"
+Demo = "https://chronosleb.github.io/universal-imu-control-dashboard/"
 
 [project.scripts]
 imuctl = "imuctl.__main__:main"
