@@ -50,6 +50,8 @@ jobs:
         with:
           submodules: recursive
       - run: sudo apt-get update && sudo apt-get install -y cmake libyaml-cpp-dev libudev-dev
-      - run: cmake -S sdk -B sdk/build -DCMAKE_BUILD_TYPE=Release && cmake --build sdk/build -j 4
-      - run: cmake -S bridge -B bridge/build -DCMAKE_BUILD_TYPE=Release && cmake --build bridge/build -j 4
+      # The SDK's bundled yaml-cpp uses uint16_t without <cstdint>, which newer
+      # GCC (ubuntu-latest is 26.04) rejects; include it for every file.
+      - run: cmake -S sdk -B sdk/build -DCMAKE_BUILD_TYPE=Release -DCMAKE_CXX_FLAGS="-include cstdint" && cmake --build sdk/build -j 4
+      - run: cmake -S bridge -B bridge/build -DCMAKE_BUILD_TYPE=Release -DCMAKE_CXX_FLAGS="-include cstdint" && cmake --build bridge/build -j 4
       - run: ./bridge/build/imx_bridge --help || test $? -eq 2
